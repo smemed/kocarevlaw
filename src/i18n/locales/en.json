@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Law Office Kocarev | Est. 1967 — Skopje & International Legal Counsel",
-    "description": "Law Office Kocarev in Skopje bridges 59+ years of Macedonian legal heritage (est. 1967) with European expertise in International Business Law and Intellectual Property Licensing.",
+    "description": "Three generations of Macedonian legal heritage in Skopje since 1967 (founded by Bar Doyen Savo Kocarev, License No. 31) combined with European expertise in International Business Law and IP Licensing.",
     "privacyTitle": "Privacy & Cookie Policy | Law Office Kocarev",
     "privacyDescription": "GDPR and North Macedonia Data Protection Law notice for Law Office Kocarev (Адвокатска Канцеларија Коцарев)."
   },
@@ -19,18 +19,18 @@
     "languageLabel": "Select language"
   },
   "hero": {
-    "badge": "Skopje, North Macedonia  •  Established 1967",
-    "headline": "59 Years of Macedonian Legal Heritage, Aligned with European Business",
-    "subheadline": "Represented by Attorney at Law Pavel Kocarev — Master of Laws in International Business Law (ULB Brussels), combining local courtroom authority with cross-border European advisory and IP licensing expertise.",
+    "badge": "Skopje, North Macedonia  •  Three Generations Since 1967",
+    "headline": "59 Years of Family Legal Heritage, Aligned with European Business",
+    "subheadline": "Founded in 1967 by Macedonian Bar Doyen Savo Kocarev (License No. 31) and continued today by third-generation Attorney Pavel Kocarev (LL.M., ULB Brussels) across Macedonian, EU business, and IP licensing law.",
     "primaryCta": "Schedule a Consultation",
     "secondaryCta": "Explore Practice Areas",
     "dossierEyebrow": "Attorney Profile",
     "dossierName": "Pavel Kocarev",
-    "dossierRole": "Attorney at Law",
+    "dossierRole": "Third-Generation Attorney at Law",
     "dossierItems": [
       {
-        "label": "Firm Heritage",
-        "value": "Established 1967 in Skopje"
+        "label": "Family Legal Legacy",
+        "value": "Est. 1967 by Savo Kocarev (Bar License No. 31)"
       },
       {
         "label": "European Credentials",
@@ -48,11 +48,49 @@
   },
   "about": {
     "eyebrow": "Heritage & Counsel",
-    "title": "A Trusted Skopje Practice Since 1967",
-    "heritageTitle": "Nearly Six Decades of Continuity",
+    "title": "Three Generations of Legal Standing in Skopje Since 1967",
+    "heritageTitle": "From Bar License No. 31 to European Advisory",
     "heritageParagraphs": [
-      "Founded in Skopje in 1967, Law Office Kocarev has served domestic enterprises, families, and international investors across nearly six decades of institutional and economic transformation in North Macedonia.",
-      "Today, the practice unites this enduring local standing with modern European legal education—guiding clients seamlessly across North Macedonian regulation, EU-Balkan commerce, and international intellectual property transactions."
+      "What began on 1 July 1967 when Macedonian Bar Doyen Savo Kocarev (License No. 31) opened his Skopje practice has grown into a three-generation family commitment to principled advocacy and institutional trust.",
+      "Carried forward by second-generation Attorney and registered IP representative Irena Kocareva and third-generation Attorney Pavel Kocarev (LL.M., ULB Brussels), the office pairs nearly six decades of local standing with modern European commercial and intellectual property counsel."
+    ],
+    "generationsEyebrow": "Family Tradition",
+    "generationsTitle": "Three Generations of Attorneys",
+    "generationsSubtitle": "Continuous Skopje practice rooted in the Faculty of Law \"Iustinianus Primus\" and the Macedonian Bar since 1967.",
+    "generations": [
+      {
+        "era": "1st Generation  •  1967–2022",
+        "name": "Savo Kocarev",
+        "role": "Founder  •  Doyen of the Macedonian Bar",
+        "bio": "Born in Ohrid (1928) and educated at \"Iustinianus Primus\" in Skopje, Savo Kocarev served as an expert associate at Municipal Court Skopje 1 before entering the Register of Attorneys on 1 July 1967 with License No. 31. Practising actively for 55 years, he earned a Special Plaque of Recognition from the Bar Association in 2021.",
+        "highlights": [
+          "Bar License No. 31",
+          "55 Years Active Practice",
+          "2021 Bar Plaque"
+        ]
+      },
+      {
+        "era": "2nd Generation  •  Since 1993",
+        "name": "Irena Kocareva",
+        "role": "Attorney at Law & IP Representative",
+        "bio": "Leading the Skopje law office at DTC Mavrovka since September 1993, Irena Kocareva built decades of civil, commercial, and corporate representation while serving as an Authorized Industrial Property Representative before North Macedonia's State Office of Industrial Property (IPPO).",
+        "highlights": [
+          "DTC Mavrovka Practice",
+          "Authorized IPPO Representative",
+          "Trademarks & Patents"
+        ]
+      },
+      {
+        "era": "3rd Generation  •  Since 2018",
+        "name": "Pavel Kocarev",
+        "role": "Attorney at Law  •  LL.M. (ULB Brussels)",
+        "bio": "Sharing the \"Iustinianus Primus\" alma mater of his grandfather, Pavel joined the office in 2018 and expanded its international reach with an LL.M. in International Business Law from ULB Brussels, the Hamburg IP Licensing program (2023), Bar admission (2024), and active practice since 2026.",
+        "highlights": [
+          "LL.M. ULB Brussels",
+          "Hamburg IP Licensing (2023)",
+          "5 Working Languages"
+        ]
+      }
     ],
     "profileEyebrow": "Attorney at Law",
     "attorneyName": "Pavel Kocarev",
