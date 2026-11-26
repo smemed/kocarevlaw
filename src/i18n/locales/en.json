@@ -1,0 +1,283 @@
+{
+  "meta": {
+    "title": "Law Office Kocarev | Est. 1967 — Skopje & International Legal Counsel",
+    "description": "Law Office Kocarev in Skopje bridges 59+ years of Macedonian legal heritage (est. 1967) with European expertise in International Business Law and Intellectual Property Licensing.",
+    "privacyTitle": "Privacy & Cookie Policy | Law Office Kocarev",
+    "privacyDescription": "GDPR and North Macedonia Data Protection Law notice for Law Office Kocarev (Адвокатска Канцеларија Коцарев)."
+  },
+  "nav": {
+    "brand": "KOCAREV LAW",
+    "est": "Est. 1967",
+    "home": "Home",
+    "about": "About",
+    "practiceAreas": "Practice Areas",
+    "contact": "Contact",
+    "scheduleCta": "Consultation",
+    "skipToContent": "Skip to main content",
+    "menuOpen": "Open navigation menu",
+    "menuClose": "Close navigation menu",
+    "languageLabel": "Select language"
+  },
+  "hero": {
+    "badge": "Skopje, North Macedonia  •  Established 1967",
+    "headline": "59 Years of Macedonian Legal Heritage, Aligned with European Business",
+    "subheadline": "Represented by Attorney at Law Pavel Kocarev — Master of Laws in International Business Law (ULB Brussels), combining local courtroom authority with cross-border European advisory and IP licensing expertise.",
+    "primaryCta": "Schedule a Consultation",
+    "secondaryCta": "Explore Practice Areas",
+    "dossierEyebrow": "Attorney Profile",
+    "dossierName": "Pavel Kocarev",
+    "dossierRole": "Attorney at Law",
+    "dossierItems": [
+      {
+        "label": "Firm Heritage",
+        "value": "Established 1967 in Skopje"
+      },
+      {
+        "label": "European Credentials",
+        "value": "LL.M. International Business Law, ULB Brussels"
+      },
+      {
+        "label": "Specialised Focus",
+        "value": "International Business Law & IP Licensing"
+      },
+      {
+        "label": "Working Languages",
+        "value": "Macedonian, English, French, Bulgarian, Croatian"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Heritage & Counsel",
+    "title": "A Trusted Skopje Practice Since 1967",
+    "heritageTitle": "Nearly Six Decades of Continuity",
+    "heritageParagraphs": [
+      "Founded in Skopje in 1967, Law Office Kocarev has served domestic enterprises, families, and international investors across nearly six decades of institutional and economic transformation in North Macedonia.",
+      "Today, the practice unites this enduring local standing with modern European legal education—guiding clients seamlessly across North Macedonian regulation, EU-Balkan commerce, and international intellectual property transactions."
+    ],
+    "profileEyebrow": "Attorney at Law",
+    "attorneyName": "Pavel Kocarev",
+    "attorneyTitle": "Attorney at Law • Bar Association of the Republic of North Macedonia",
+    "attorneyBio": "Pavel Kocarev joined Law Office Kocarev in 2018 and brings specialized postgraduate training from Brussels, Skopje, and Hamburg to complex commercial, cross-border, and intellectual property matters.",
+    "timelineTitle": "Professional Timeline",
+    "timeline": [
+      {
+        "year": "2018",
+        "title": "Legal Intern — Law Office Kocarev",
+        "description": "Began practice at the firm in Skopje, building foundational experience in civil, corporate, and commercial matters."
+      },
+      {
+        "year": "2023",
+        "title": "IP Licensing Program — Hamburg",
+        "description": "Completed the Licensing Transactions in Intellectual Property Summer Program (Bucerius Law School & UC Law San Francisco)."
+      },
+      {
+        "year": "2024",
+        "title": "Macedonian Bar Exam",
+        "description": "Successfully passed the Bar Examination of the Republic of North Macedonia."
+      },
+      {
+        "year": "2026",
+        "title": "Attorney at Law — Active Practice",
+        "description": "Practising as an admitted Attorney at Law, advising domestic and international clients across business, EU, and IP law."
+      }
+    ],
+    "educationTitle": "Academic Credentials",
+    "education": [
+      {
+        "degree": "Master of Laws (LL.M.) in International Business Law",
+        "institution": "Université Libre de Bruxelles (ULB)",
+        "location": "Brussels, Belgium"
+      },
+      {
+        "degree": "Master of Laws (LL.M.)",
+        "institution": "Faculty of Law \"Iustinianus Primus\", Ss. Cyril and Methodius University",
+        "location": "Skopje, North Macedonia"
+      },
+      {
+        "degree": "Licensing Transactions in Intellectual Property (2023)",
+        "institution": "Bucerius Law School & UC Law San Francisco Summer Program",
+        "location": "Hamburg, Germany"
+      }
+    ],
+    "languagesTitle": "Languages Spoken",
+    "languages": [
+      "Macedonian",
+      "English",
+      "French",
+      "Bulgarian",
+      "Croatian"
+    ]
+  },
+  "practiceAreas": {
+    "eyebrow": "Areas of Expertise",
+    "title": "Focused Legal Counsel for Domestic & International Clients",
+    "subtitle": "Delivering tailored representation rooted in Macedonian statutory practice and international European standards.",
+    "featuredBadge": "Specialised Focus",
+    "consultationCta": "Discuss a matter",
+    "areas": [
+      {
+        "id": "international-business",
+        "icon": "globe",
+        "featured": true,
+        "title": "International Business Law",
+        "summary": "Cross-border legal strategy informed by LL.M. training in Brussels, structuring commercial ventures between North Macedonia, the EU, and global partners.",
+        "points": [
+          "Cross-border commercial & distribution contracts",
+          "Foreign direct investment & joint ventures",
+          "International trade & regulatory compliance"
+        ]
+      },
+      {
+        "id": "intellectual-property",
+        "icon": "shield",
+        "featured": true,
+        "title": "Intellectual Property & Licensing",
+        "summary": "Specialized transactional advisory on intellectual property protection, technology transfer, and international licensing agreements.",
+        "points": [
+          "IP licensing & technology transfer agreements",
+          "Software, brand & copyright commercialization",
+          "Trademark strategy & rights enforcement"
+        ]
+      },
+      {
+        "id": "corporate-commercial",
+        "icon": "building",
+        "featured": false,
+        "title": "Corporate & Commercial Law",
+        "summary": "End-to-end corporate representation for businesses operating in North Macedonia, from incorporation to restructuring.",
+        "points": [
+          "Company formation & statutory registration in MK",
+          "Mergers, acquisitions & corporate governance",
+          "Shareholder agreements & commercial contracts"
+        ]
+      },
+      {
+        "id": "eu-cross-border",
+        "icon": "landmark",
+        "featured": false,
+        "title": "EU Law & Cross-Border Advisory",
+        "summary": "Practical guidance on European regulatory alignment, EU–Balkan market entry, and cross-border contractual frameworks.",
+        "points": [
+          "EU regulatory alignment & compliance checks",
+          "EU–North Macedonia trade & market entry",
+          "Cross-border corporate & contractual structuring"
+        ]
+      },
+      {
+        "id": "real-estate",
+        "icon": "mapPin",
+        "featured": false,
+        "title": "Real Estate & Construction",
+        "summary": "Thorough legal due diligence and transaction representation for commercial and residential real estate acquisitions.",
+        "points": [
+          "Property acquisition & cadastre title due diligence",
+          "Commercial lease drafting & negotiation",
+          "Zoning, permitting & construction contracts"
+        ]
+      },
+      {
+        "id": "civil-litigation",
+        "icon": "scale",
+        "featured": false,
+        "title": "Civil Litigation & Dispute Resolution",
+        "summary": "Principled advocacy and strategic representation before Macedonian civil and commercial courts as well as alternative dispute forums.",
+        "points": [
+          "Representation before North Macedonian courts",
+          "Commercial, contract & debt recovery disputes",
+          "Pre-litigation settlement & arbitration support"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact & Location",
+    "title": "Schedule a Consultation",
+    "subtitle": "Direct legal correspondence in Macedonian, English, French, Bulgarian, or Croatian. Appointments are available in person in Skopje or remotely.",
+    "officeLabel": "Law Office",
+    "officeName": "Law Office Kocarev (Адвокатска Канцеларија Коцарев)",
+    "addressLabel": "Office Address",
+    "address": "Bul. Krste Misirkov No. 11, DTC Mavrovka, Lamela C 1/10, 1000 Skopje, North Macedonia",
+    "phoneLabel": "Telephone",
+    "emailLabel": "Email",
+    "hoursLabel": "Consultation Hours",
+    "hoursValue": "Monday – Friday, 09:00 – 17:00 CET (By appointment)",
+    "mapTitle": "Map showing Law Office Kocarev at DTC Mavrovka, Skopje",
+    "openGoogleMaps": "Open in Google Maps",
+    "openOsm": "Open in OpenStreetMap",
+    "form": {
+      "title": "Send an Inquiry",
+      "subtitle": "Please provide a brief overview of your matter. Submitting this form does not establish an attorney–client relationship.",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Elena Nikolova",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "name@company.com",
+      "phoneLabel": "Phone Number (Optional)",
+      "phonePlaceholder": "+389 ...",
+      "areaLabel": "Area of Interest",
+      "areaPlaceholder": "Select a practice area",
+      "messageLabel": "Brief Summary of Matter",
+      "messagePlaceholder": "Describe your legal inquiry without sharing confidential documents...",
+      "gdprConsentPrefix": "I acknowledge the",
+      "gdprConsentLink": "Privacy Policy",
+      "gdprConsentSuffix": "and consent to the processing of my contact details solely to respond to this inquiry.",
+      "submit": "Send Consultation Request",
+      "submitting": "Sending...",
+      "validation": {
+        "nameRequired": "Please enter your full name.",
+        "emailInvalid": "Please enter a valid email address.",
+        "messageRequired": "Please provide a brief summary of your inquiry (at least 10 characters).",
+        "consentRequired": "Please confirm the privacy notice before submitting."
+      },
+      "successTitle": "Inquiry Sent",
+      "successBody": "Thank you. Your inquiry has been transmitted and Attorney Pavel Kocarev will respond shortly.",
+      "mailtoReadyTitle": "Email Draft Prepared",
+      "mailtoReadyBody": "Your inquiry details are validated. Click below to open your email client addressed directly to",
+      "mailtoButton": "Open Email Draft",
+      "errorBody": "We could not submit the form automatically. Please send your inquiry directly by email using the button below.",
+      "reset": "Send another inquiry"
+    }
+  },
+  "footer": {
+    "tagline": "Serving domestic and international clients from Skopje since 1967.",
+    "quickLinksTitle": "Navigation",
+    "legalTitle": "Compliance & Legal",
+    "privacyLink": "Privacy Policy (GDPR)",
+    "cookieLink": "Cookie Notice",
+    "barDisclosure": "Pavel Kocarev is an Attorney at Law admitted to the Bar Association of the Republic of North Macedonia (Адвокатска Комора на Република Северна Македонија).",
+    "disclaimer": "Information on this website is provided for general informational purposes only and does not constitute legal advice or establish an attorney–client relationship.",
+    "copyright": "Law Office Kocarev. All rights reserved."
+  },
+  "legal": {
+    "backHome": "Back to Home",
+    "lastUpdated": "Last updated: November 2026",
+    "privacyTitle": "Privacy Policy (GDPR & Macedonian LPDP)",
+    "privacyIntro": "Law Office Kocarev (Адвокатска Канцеларија Коцарев), located at Bul. Krste Misirkov No. 11, DTC Mavrovka, Lamela C 1/10, 1000 Skopje, North Macedonia, respects your privacy and processes personal data in accordance with the EU General Data Protection Regulation (GDPR) and the Law on Personal Data Protection of North Macedonia (ЗЗЛП).",
+    "privacySections": [
+      {
+        "heading": "1. Data Controller",
+        "body": "The data controller responsible for personal data collected via this website is Law Office Kocarev (Attorney at Law Pavel Kocarev), reachable via the contact email and telephone listed on this website."
+      },
+      {
+        "heading": "2. Data Collected & Purpose",
+        "body": "We collect only the contact details you voluntarily submit through the consultation form or direct email (name, email address, optional phone number, and inquiry text) solely to respond to your request and evaluate potential legal representation (Art. 6(1)(a) & 6(1)(b) GDPR)."
+      },
+      {
+        "heading": "3. Third-Party Services & Embedded Map",
+        "body": "This static website uses self-hosted fonts and does not load Google Analytics or advertising trackers. On the Contact section, an embedded OpenStreetMap frame is displayed for office directions; loading the map communicates your IP address to OpenStreetMap tile servers under their privacy policy."
+      },
+      {
+        "heading": "4. Retention & Your Rights",
+        "body": "Inquiry data is retained only as long as necessary to address your correspondence or comply with statutory bar and accounting obligations. Under GDPR and Macedonian law, you have the right to request access, rectification, erasure, restriction, or withdrawal of consent at any time by emailing us."
+      }
+    ],
+    "cookieTitle": "Cookie Notice",
+    "cookieIntro": "This website follows a strict privacy-by-design approach and does not set advertising, analytics, or cross-site tracking cookies.",
+    "cookieDetails": "We store only a single local browser preference entry (kocarev_cookie_notice) in localStorage so that once you acknowledge this notice, it does not reappear on subsequent visits. Essential functional storage only—no personal profiling is performed.",
+    "banner": {
+      "message": "This website uses strictly necessary local storage only and sets zero tracking or advertising cookies.",
+      "learnMore": "Cookie & Privacy Notice",
+      "accept": "Acknowledge"
+    },
+    "closeModal": "Close"
+  }
+}
